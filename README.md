@@ -135,3 +135,7 @@ Neither is in git.
 3. Delete `~/.config/muse-claude-bridge/`, this folder, and the service files: on Linux
    `~/.config/systemd/user/muse-claude-*.service`, on macOS
    `~/Library/LaunchAgents/muse-claude-*.plist`.
+
+## Licence
+
+[MIT](LICENSE)
